@@ -115,8 +115,8 @@ const PROJECTS = {
     year: '2026',
     client: 'Konsep Kampanye Travel Religi',
     image: null,
-    externalUrl: 'https://wa.me/6285600122008?text=Halo%20Caesar%2C%20saya%20ingin%20diskusi%20tentang%20strategi%20iklan%20dan%20funnel%20digital.',
-    externalLabel: 'Diskusikan Strategi Serupa',
+    externalUrl: 'https://drive.google.com/file/d/1jOYpNjhvbJ9usDSrH3OF3aD0H88e8_6n/view?usp=sharing',
+    externalLabel: 'Lihat Dokumen Funnel',
     summary:
       'Perancangan alur full-funnel iklan digital (Awareness → Consideration → Conversion) untuk menangkap prospek jamaah potensial dan mengoptimalkan biaya per pesan WhatsApp.',
     challenge:
