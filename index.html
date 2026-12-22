@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caesar Vawwaz Alvairuz Hidayat — Digital Marketer Portfolio</title>
+  <meta name="description" content="Portofolio personal Caesar Vawwaz Alvairuz Hidayat, Digital Marketer yang berfokus pada strategi konten, website landing page, SEO, media sosial, dan konversi WhatsApp." />
+
+  <!-- Google Fonts: Display bold khas editorial zine + Body modern -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#f2f2f0',
+            ink: '#111111',
+            accent: '#ef233c',
+            wa: '#16a34a'
+          },
+          fontFamily: {
+            display: ['Archivo Black', 'Impact', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="paper-grid text-ink selection:bg-accent selection:text-white">
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header id="site-header" class="site-header sticky top-0 z-50 border-b border-transparent">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between">
+      <!-- Brand -->
+      <a href="#top" class="flex items-center gap-2 group" aria-label="Beranda Caesar Vawwaz">
+        <span class="w-8 h-8 rounded-md bg-ink text-white font-display text-sm flex items-center justify-center group-hover:bg-accent transition-colors">C</span>
+        <span class="font-display text-lg tracking-tight text-ink">CAESAR<span class="text-accent">.</span></span>
+        <span class="hidden sm:inline-block text-[11px] font-bold tracking-widest uppercase text-ink/50 border border-ink/20 rounded-full px-2 py-0.5 ml-1">2026</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-bold" aria-label="Navigasi Utama">
+        <a href="#tentang" class="nav-link text-ink/80 hover:text-ink transition-colors">Tentang</a>
+        <a href="#keahlian" class="nav-link text-ink/80 hover:text-ink transition-colors">Keahlian</a>
+        <a href="#portofolio" class="nav-link text-ink/80 hover:text-ink transition-colors">Portofolio</a>
+        <a href="#video-showcase" class="nav-link text-ink/80 hover:text-ink transition-colors">Video</a>
+        <a href="#pengalaman" class="nav-link text-ink/80 hover:text-ink transition-colors">Pengalaman</a>
+        <a href="#kontak" class="nav-link text-ink/80 hover:text-ink transition-colors">Kontak</a>
+        <a href="https://wa.me/6285600122008?text=Halo%20Caesar%2C%20saya%20tertarik%20untuk%20berkolaborasi%20seputar%20Digital%20Marketing."
+           target="_blank" rel="noopener noreferrer"
+           class="btn-editorial inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-ink text-white text-xs uppercase tracking-wider font-bold">
+          <span>Chat WA</span>
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7"></path><path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" type="button"
+              class="md:hidden w-10 h-10 rounded-lg border border-ink/20 bg-white/80 flex flex-col items-center justify-center gap-[5px] cursor-pointer"
+              aria-label="Buka menu navigasi"
+              aria-expanded="false"
+              aria-controls="mobile-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-ink/15 bg-paper/95 backdrop-blur-md">
+      <nav class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-1 text-sm font-bold" aria-label="Navigasi Mobile">
+        <a href="#tentang" class="px-3 py-2.5 rounded-lg hover:bg-ink hover:text-white transition-colors">Tentang Saya</a>
+        <a href="#keahlian" class="px-3 py-2.5 rounded-lg hover:bg-ink hover:text-white transition-colors">Keahlian</a>
+        <a href="#portofolio" class="px-3 py-2.5 rounded-lg hover:bg-ink hover:text-white transition-colors">Portofolio Proyek</a>
+        <a href="#video-showcase" class="px-3 py-2.5 rounded-lg hover:bg-ink hover:text-white transition-colors">Konten Video</a>
+        <a href="#pengalaman" class="px-3 py-2.5 rounded-lg hover:bg-ink hover:text-white transition-colors">Pengalaman & Testimoni</a>
+        <a href="#kontak" class="px-3 py-2.5 rounded-lg hover:bg-ink hover:text-white transition-colors">Kontak</a>
+        <a href="https://wa.me/6285600122008?text=Halo%20Caesar%2C%20saya%20tertarik%20untuk%20berkolaborasi%20seputar%20Digital%20Marketing."
+           target="_blank" rel="noopener noreferrer"
+           class="mt-2 px-4 py-3 rounded-lg bg-wa text-white text-center font-extrabold tracking-wide">
+          WhatsApp: 0856-0012-2008
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== 1. HERO SECTION (Editorial Zine Masthead) ==================== -->
+    <section class="pt-6 sm:pt-12 pb-8 relative">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Top Meta Labels -->
+        <div class="flex items-center justify-between text-xs sm:text-sm font-extrabold uppercase tracking-[0.14em] mb-2 reveal in-view">
+          <span>Digital Marketer</span>
+          <span class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+            2026
+          </span>
+        </div>
+
+        <!-- Giant Masthead Typography inspired by reference -->
+        <div class="relative text-center select-none reveal in-view">
+          <h1 class="font-display text-[13vw] sm:text-[11.5vw] lg:text-[118px] leading-[0.88] text-ink tracking-[-0.04em] uppercase flex items-center justify-center flex-wrap gap-x-1 sm:gap-x-2">
+            <span>PORTF</span>
+            <span class="inline-flex items-center justify-center align-middle mx-0.5 sm:mx-1 w-[12vw] h-[12vw] sm:w-[9.5vw] sm:h-[9.5vw] lg:w-[98px] lg:h-[98px] rounded-full border-[4px] sm:border-[5px] border-ink bg-white overflow-hidden shadow-[4px_4px_0_0_#ef233c] translate-y-[-2px]">
+              <img src="asset/foto-profil.jpeg" alt="Ikon foto profil Caesar Vawwaz" class="w-full h-full object-cover object-top" />
+            </span>
+            <span>LIO</span>
+          </h1>
+          <p class="mt-3 sm:mt-4 text-xs sm:text-sm font-bold uppercase tracking-[0.22em] text-ink/60">
+            Caesar Vawwaz Alvairuz Hidayat
+          </p>
+        </div>
+
+        <!-- Simbol Dekoratif Editorial (Starburst, Diamond, Trefoil) -->
+        <div class="flex items-center justify-center gap-4 my-5 sm:my-7 text-ink reveal in-view reveal-delay-1" aria-hidden="true">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 1l2.4 6.2 6.4-1.8-3.6 5.6 5.1 4.2-6.5.8 1.2 6.6-5-4.4-5 4.4 1.2-6.6-6.5-.8 5.1-4.2-3.6-5.6 6.4 1.8z"/>
+          </svg>
+          <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+          </svg>
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="12" cy="7.5" r="4"/>
+            <circle cx="7.5" cy="14" r="4"/>
+            <circle cx="16.5" cy="14" r="4"/>
+            <rect x="10.8" y="14" width="2.4" height="7" rx="1"/>
+          </svg>
+        </div>
+
+        <!-- Headline & CTA Ringkas -->
+        <div class="max-w-3xl mx-auto text-center space-y-5 pb-4 sm:pb-6 reveal in-view reveal-delay-2">
+          <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight text-ink">
+            Mengubah Konten, Website, &amp; Strategi Digital Menjadi <span class="bg-accent text-white px-2 py-0.5 inline-block -rotate-1">Kepercayaan &amp; Penjualan.</span>
+          </h2>
+          <p class="text-sm sm:text-base text-ink/75 max-w-2xl mx-auto leading-relaxed font-medium">
+            Saya membantu brand dan bisnis — khususnya layanan travel &amp; edukasi — membangun kehadiran digital yang rapi, dipercaya audiens, dan siap menghasilkan prospek langsung ke WhatsApp.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-2">
+            <a href="#portofolio"
+               class="btn-editorial w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-ink text-white text-sm font-extrabold uppercase tracking-wider">
+              <span>Lihat Proyek</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14"></path><path d="M19 12l-7 7-7-7"></path>
+              </svg>
+            </a>
+            <a href="https://wa.me/6285600122008?text=Halo%20Caesar%2C%20saya%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi%20tentang%20project."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-editorial btn-wa w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-lg bg-wa text-white border-2 border-ink text-sm font-extrabold uppercase tracking-wider">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.94 11.94 0 0 0 5.8 1.48h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.4ZM12.06 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.63-.24-.37a9.85 9.85 0 0 1-1.51-5.22c0-5.45 4.43-9.88 9.89-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.9 6.98c0 5.45-4.43 9.84-9.89 9.84Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>Hubungi WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Torn-Paper Black Banner with Hero Portrait Cutout (signature visual dari referensi) -->
+      <div class="relative mt-6 sm:mt-8">
+        <!-- Robekan atas -->
+        <svg class="torn-divider text-[#0e0e0e]" viewBox="0 0 1440 52" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="currentColor" d="M0,26 L38,14 L74,34 L118,18 L165,30 L212,12 L262,28 L314,10 L368,32 L420,16 L474,36 L528,18 L586,28 L640,8 L695,24 L748,14 L802,32 L858,12 L914,30 L968,16 L1024,34 L1080,14 L1138,28 L1192,10 L1248,30 L1302,16 L1356,32 L1404,18 L1440,24 L1440,52 L0,52 Z"/>
+        </svg>
+
+        <!-- Pita Hitam Editorial + Foto Profil Outline Merah -->
+        <div class="paper-grid-dark relative py-8 sm:py-12 overflow-hidden">
+          <!-- Marquee Teks Besar di Belakang Foto -->
+          <div class="marquee-wrap absolute inset-0 flex items-center pointer-events-none select-none opacity-95" aria-hidden="true">
+            <div class="marquee-track font-display text-[14vw] sm:text-[11vw] lg:text-[128px] text-white whitespace-nowrap leading-none tracking-tight">
+              <span class="mx-6">CAESAR VAWWAZ</span>
+              <span class="mx-4 text-accent">✦</span>
+              <span class="mx-6">DIGITAL MARKETER</span>
+              <span class="mx-4 text-accent">✦</span>
+              <span class="mx-6">CAESAR VAWWAZ</span>
+              <span class="mx-4 text-accent">✦</span>
+              <span class="mx-6">DIGITAL MARKETER</span>
+              <span class="mx-4 text-accent">✦</span>
+            </div>
+          </div>
+
+          <!-- Foto Profil Utama dengan Outline Merah -->
+          <div class="relative z-10 max-w-6xl mx-auto px-4 flex flex-col items-center">
+            <div class="hero-cutout-frame w-56 sm:w-64 md:w-72 aspect-square rounded-2xl overflow-hidden bg-[#dcdcd9]">
+              <img src="asset/foto-profil.jpeg"
+                   alt="Foto profil Caesar Vawwaz Alvairuz Hidayat"
+                   class="w-full h-full object-cover object-top" />
+            </div>
+
+            <!-- Baris Statistik Singkat -->
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs font-extrabold uppercase tracking-wider">
+              <span class="px-3.5 py-1.5 rounded-full bg-white text-ink border border-ink">Open for Projects</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-accent text-white">Kabah Tour Case Study</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-ink text-white border border-white/25">WA: 0856-0012-2008</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Robekan bawah -->
+        <svg class="torn-divider text-[#0e0e0e]" viewBox="0 0 1440 52" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="currentColor" d="M0,0 L1440,0 L1440,26 L1392,38 L1340,18 L1284,36 L1228,16 L1174,40 L1116,22 L1062,38 L1004,16 L948,34 L894,18 L838,40 L782,20 L728,36 L672,14 L616,32 L560,18 L502,38 L446,16 L390,34 L334,18 L276,40 L220,20 L166,36 L112,14 L58,34 L0,22 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ==================== 2. TENTANG SAYA & KEAHLIAN ==================== -->
+    <section id="tentang" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
+
+          <!-- Kolom Kiri: Foto dalam Graphic-Editor Bounding Box -->
+          <div class="lg:col-span-3 reveal">
+            <div class="max-w-[260px] mx-auto lg:mx-0">
+              <div class="editor-frame">
+                <span class="editor-handle tl" aria-hidden="true"></span>
+                <span class="editor-handle tc" aria-hidden="true"></span>
+                <span class="editor-handle tr" aria-hidden="true"></span>
+                <span class="editor-handle ml" aria-hidden="true"></span>
+                <span class="editor-handle mr" aria-hidden="true"></span>
+                <span class="editor-handle bl" aria-hidden="true"></span>
+                <span class="editor-handle bc" aria-hidden="true"></span>
+                <span class="editor-handle br" aria-hidden="true"></span>
+                <img src="asset/foto-profil.jpeg"
+                     alt="Potret editorial Caesar Vawwaz"
+                     class="w-full aspect-[4/5] object-cover object-top" />
+              </div>
+              <div class="mt-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-widest text-ink/55">
+                <span>IMG_PROFIL.JPEG</span>
+                <span class="text-accent">100%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Tengah: HELLO + Bio & Pendidikan -->
+          <div class="lg:col-span-5 space-y-5 reveal reveal-delay-1">
+            <div>
+              <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-accent mb-2">Tentang Saya</span>
+              <h2 class="font-display text-5xl sm:text-6xl leading-[0.95] text-ink">HELLO<span class="text-accent">.</span></h2>
+            </div>
+
+            <p class="text-sm sm:text-base font-bold text-ink">
+              Halo, saya Caesar Vawwaz Alvairuz Hidayat.
+            </p>
+            <p class="text-sm sm:text-[15px] text-ink/75 leading-relaxed">
+              Bagi saya, digital marketing bukan sekadar mengejar angka tayangan — melainkan membangun <strong>kepercayaan</strong>, menyusun pesan yang menyentuh, dan memudahkan audiens mengambil keputusan.
+            </p>
+            <p class="text-sm sm:text-[15px] text-ink/75 leading-relaxed">
+              Saya menikmati proses dari hulu ke hilir: mulai dari meriset sudut pandang konten, menulis artikel SEO, mengelola feed media sosial, membuat landing page yang rapi, hingga menyusun alur konversi WhatsApp agar setiap klik memiliki peluang nyata menjadi pelanggan.
+            </p>
+
+            <!-- Ringkasan Fokus & Nilai -->
+            <div class="pt-3 border-t border-ink/15 grid grid-cols-3 gap-3">
+              <div>
+                <p class="font-display text-2xl sm:text-3xl text-ink">6+</p>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-ink/60">Fokus Proyek</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl sm:text-3xl text-accent">360°</p>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-ink/60">Digital Funnel</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl sm:text-3xl text-ink">100%</p>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-ink/60">Berorientasi Hasil</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Skills Grid Badge / Card Rapi -->
+          <div id="keahlian" class="lg:col-span-4 space-y-5 reveal reveal-delay-2 scroll-mt-24">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display text-2xl sm:text-3xl uppercase text-ink">SKILLS</h3>
+              <span class="text-xs font-bold uppercase tracking-widest text-ink/50">Core Stack</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div class="skill-tile rounded-xl border border-ink/20 bg-white p-3.5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-[#111111] text-white font-display text-sm flex items-center justify-center shrink-0">SM</div>
+                <div class="min-w-0">
+                  <p class="text-xs font-extrabold text-ink leading-tight">Social Media</p>
+                  <p class="text-[11px] text-ink/55 truncate">Strategy &amp; Content</p>
+                </div>
+              </div>
+
+              <div class="skill-tile rounded-xl border border-ink/20 bg-white p-3.5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-accent text-white font-display text-sm flex items-center justify-center shrink-0">AD</div>
+                <div class="min-w-0">
+                  <p class="text-xs font-extrabold text-ink leading-tight">Meta &amp; TikTok Ads</p>
+                  <p class="text-[11px] text-ink/55 truncate">Paid Funnel</p>
+                </div>
+              </div>
+
+              <div class="skill-tile rounded-xl border border-ink/20 bg-white p-3.5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-[#1d4ed8] text-white font-display text-sm flex items-center justify-center shrink-0">SE</div>
+                <div class="min-w-0">
+                  <p class="text-xs font-extrabold text-ink leading-tight">SEO &amp; Artikel</p>
+                  <p class="text-[11px] text-ink/55 truncate">Search Intent</p>
+                </div>
+              </div>
+
+              <div class="skill-tile rounded-xl border border-ink/20 bg-white p-3.5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-[#ca8a04] text-white font-display text-sm flex items-center justify-center shrink-0">WP</div>
+                <div class="min-w-0">
+                  <p class="text-xs font-extrabold text-ink leading-tight">Landing Page</p>
+                  <p class="text-[11px] text-ink/55 truncate">Web Conversion</p>
+                </div>
+              </div>
+
+              <div class="skill-tile rounded-xl border border-ink/20 bg-white p-3.5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-[#7c3aed] text-white font-display text-sm flex items-center justify-center shrink-0">CW</div>
+                <div class="min-w-0">
+                  <p class="text-xs font-extrabold text-ink leading-tight">Copywriting</p>
+                  <p class="text-[11px] text-ink/55 truncate">Story &amp; Hook</p>
+                </div>
+              </div>
+
+              <div class="skill-tile rounded-xl border border-ink/20 bg-white p-3.5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-wa text-white font-display text-sm flex items-center justify-center shrink-0">WA</div>
+                <div class="min-w-0">
+                  <p class="text-xs font-extrabold text-ink leading-tight">WA Closing</p>
+                  <p class="text-[11px] text-ink/55 truncate">Sales Funnel</p>
+                </div>
+              </div>
+
+              <div class="skill-tile rounded-xl border border-ink/20 bg-white p-3.5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-[#0f766e] text-white font-display text-sm flex items-center justify-center shrink-0">CV</div>
+                <div class="min-w-0">
+                  <p class="text-xs font-extrabold text-ink leading-tight">Visual Design</p>
+                  <p class="text-[11px] text-ink/55 truncate">Canva &amp; Feed</p>
+                </div>
+              </div>
+
+              <div class="skill-tile rounded-xl border border-ink/20 bg-white p-3.5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-[#334155] text-white font-display text-sm flex items-center justify-center shrink-0">GA</div>
+                <div class="min-w-0">
+                  <p class="text-xs font-extrabold text-ink leading-tight">Analytics</p>
+                  <p class="text-[11px] text-ink/55 truncate">Insight &amp; Report</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PORTOFOLIO PROYEK (GRID 3 KOLOM — 6 CARD) ==================== -->
+    <section id="portofolio" class="py-16 sm:py-24 border-t border-ink/15 bg-white/55">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header Section -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-accent mb-2">Karya Terpilih</span>
+            <h2 class="font-display text-4xl sm:text-5xl text-ink leading-none">
+              PORTOFOLIO<span class="text-accent">.</span>
+            </h2>
+            <p class="text-sm sm:text-base text-ink/70 mt-3 max-w-xl">
+              Kumpulan proyek nyata dan studi kasus strategi digital marketing yang berfokus pada kredibilitas brand serta konversi.
+            </p>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter kategori proyek">
+            <button type="button" data-filter="all" aria-pressed="true"
+                    class="filter-btn active px-4 py-2 rounded-full border border-ink/25 bg-white text-xs font-bold uppercase tracking-wider cursor-pointer">
+              Semua (6)
+            </button>
+            <button type="button" data-filter="website" aria-pressed="false"
+                    class="filter-btn px-4 py-2 rounded-full border border-ink/25 bg-white text-xs font-bold uppercase tracking-wider cursor-pointer">
+              Website
+            </button>
+            <button type="button" data-filter="social" aria-pressed="false"
+                    class="filter-btn px-4 py-2 rounded-full border border-ink/25 bg-white text-xs font-bold uppercase tracking-wider cursor-pointer">
+              Social Media
+            </button>
+            <button type="button" data-filter="artikel" aria-pressed="false"
+                    class="filter-btn px-4 py-2 rounded-full border border-ink/25 bg-white text-xs font-bold uppercase tracking-wider cursor-pointer">
+              Artikel &amp; SEO
+            </button>
+            <button type="button" data-filter="video" aria-pressed="false"
+                    class="filter-btn px-4 py-2 rounded-full border border-ink/25 bg-white text-xs font-bold uppercase tracking-wider cursor-pointer">
+              Video &amp; Ads
+            </button>
+          </div>
+        </div>
+
+        <!-- 6 Card Grid (1 kolom HP, 2 tablet, 3 desktop) -->
+        <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- CARD 1: Website -->
+          <article class="project-card rounded-2xl border-2 border-ink/15 bg-white overflow-hidden flex flex-col reveal" data-category="website">
+            <div class="relative aspect-[4/3] overflow-hidden bg-[#eaeae7] border-b border-ink/10">
+              <img src="asset/project_website.png" alt="Website Landing Page Kabah Tour" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-ink text-white text-[11px] font-bold uppercase tracking-wider">Website</span>
+            </div>
+            <div class="p-5 flex flex-col flex-1">
+              <h3 class="font-extrabold text-lg text-ink leading-snug">Landing Page Kabah Tour</h3>
+              <p class="text-sm text-ink/70 mt-2 leading-relaxed flex-1">
+                Website resmi bertema hitam-emas elegan untuk informasi paket haji &amp; umrah dengan CTA konsultasi WhatsApp.
+              </p>
+              <div class="mt-5 pt-4 border-t border-ink/10 flex items-center justify-between gap-2">
+                <button type="button" data-project-open="website"
+                        class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-ink hover:text-accent transition-colors cursor-pointer">
+                  <span>Lihat Detail</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+                <a href="https://kabahtour.my.id" target="_blank" rel="noopener noreferrer"
+                   class="text-xs font-bold text-ink/55 hover:text-ink underline underline-offset-4">
+                  kabahtour.my.id ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2: Social Media -->
+          <article class="project-card rounded-2xl border-2 border-ink/15 bg-white overflow-hidden flex flex-col reveal reveal-delay-1" data-category="social">
+            <div class="relative aspect-[4/3] overflow-hidden bg-[#eaeae7] border-b border-ink/10">
+              <img src="asset/project_sosialmedia.png" alt="Konten Sosial Media Instagram Kabah Tour" class="w-full h-full object-cover object-top" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-accent text-white text-[11px] font-bold uppercase tracking-wider">Social Media</span>
+            </div>
+            <div class="p-5 flex flex-col flex-1">
+              <h3 class="font-extrabold text-lg text-ink leading-snug">Konten Instagram @kab.ahtour</h3>
+              <p class="text-sm text-ink/70 mt-2 leading-relaxed flex-1">
+                Perancangan feed edukasi ibadah, pengingat doa, dan promo umrah dengan identitas visual yang konsisten.
+              </p>
+              <div class="mt-5 pt-4 border-t border-ink/10 flex items-center justify-between gap-2">
+                <button type="button" data-project-open="social"
+                        class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-ink hover:text-accent transition-colors cursor-pointer">
+                  <span>Lihat Detail</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+                <a href="https://www.instagram.com/kab.ahtour/" target="_blank" rel="noopener noreferrer"
+                   class="text-xs font-bold text-ink/55 hover:text-ink underline underline-offset-4">
+                  @kab.ahtour ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3: Artikel SEO -->
+          <article class="project-card rounded-2xl border-2 border-ink/15 bg-white overflow-hidden flex flex-col reveal reveal-delay-2" data-category="artikel">
+            <div class="relative aspect-[4/3] overflow-hidden bg-[#eaeae7] border-b border-ink/10">
+              <img src="asset/project_artikel.png" alt="Artikel SEO Pentingnya Kepercayaan Travel Haji dan Umrah" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#1d4ed8] text-white text-[11px] font-bold uppercase tracking-wider">Artikel &amp; SEO</span>
+            </div>
+            <div class="p-5 flex flex-col flex-1">
+              <h3 class="font-extrabold text-lg text-ink leading-snug">Artikel: Kepercayaan Travel Umrah</h3>
+              <p class="text-sm text-ink/70 mt-2 leading-relaxed flex-1">
+                Artikel blog edukatif &amp; SEO-friendly yang membantu calon jamaah memahami pentingnya legalitas dan amanah.
+              </p>
+              <div class="mt-5 pt-4 border-t border-ink/10 flex items-center justify-between gap-2">
+                <button type="button" data-project-open="artikel"
+                        class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-ink hover:text-accent transition-colors cursor-pointer">
+                  <span>Lihat Detail</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+                <a href="https://kabahtour.my.id/pentingnya-kepercayaan-travel-haji-umrah/" target="_blank" rel="noopener noreferrer"
+                   class="text-xs font-bold text-ink/55 hover:text-ink underline underline-offset-4">
+                  Baca Artikel ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 4: Video TikTok -->
+          <article class="project-card rounded-2xl border-2 border-ink/15 bg-white overflow-hidden flex flex-col reveal" data-category="video">
+            <div class="relative aspect-[4/3] overflow-hidden paper-grid-dark border-b border-ink/10 p-5 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-full bg-accent text-white text-[11px] font-bold uppercase tracking-wider">Video TikTok</span>
+                <span class="w-8 h-8 rounded-full bg-white/10 border border-white/25 flex items-center justify-center">
+                  <svg class="w-3.5 h-3.5 fill-white ml-0.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <div>
+                <p class="font-display text-2xl leading-tight">#Rindu<span class="text-accent">Baitullah</span></p>
+                <p class="text-xs text-white/70 mt-1.5">Short-form emotional video · 9:16 Vertical</p>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col flex-1">
+              <h3 class="font-extrabold text-lg text-ink leading-snug">Konten Video TikTok Umrah</h3>
+              <p class="text-sm text-ink/70 mt-2 leading-relaxed flex-1">
+                Video vertikal bernuansa doa di depan Ka'bah untuk mendorong komentar, share, dan kedekatan emosional audiens.
+              </p>
+              <div class="mt-5 pt-4 border-t border-ink/10 flex items-center justify-between gap-2">
+                <button type="button" data-project-open="tiktok"
+                        class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-ink hover:text-accent transition-colors cursor-pointer">
+                  <span>Lihat Detail</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+                <a href="#video-showcase" class="text-xs font-bold text-ink/55 hover:text-ink underline underline-offset-4">
+                  Tonton Video ↓
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 5: Meta Ads Funnel -->
+          <article class="project-card rounded-2xl border-2 border-ink/15 bg-white overflow-hidden flex flex-col reveal reveal-delay-1" data-category="video">
+            <div class="relative aspect-[4/3] overflow-hidden bg-[#f7f7f4] border-b border-ink/10 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-full bg-ink text-white text-[11px] font-bold uppercase tracking-wider">Paid Ads</span>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-ink/45">Case Study</span>
+              </div>
+              <!-- Visual Diagram Funnel Mini -->
+              <div class="space-y-2 my-2" aria-hidden="true">
+                <div class="h-6 rounded bg-ink text-white text-[10px] font-extrabold uppercase tracking-widest flex items-center justify-between px-3">
+                  <span>1. Awareness</span><span>Video / Reach</span>
+                </div>
+                <div class="h-6 w-[84%] mx-auto rounded bg-accent text-white text-[10px] font-extrabold uppercase tracking-widest flex items-center justify-between px-3">
+                  <span>2. Trust</span><span>Edukasi</span>
+                </div>
+                <div class="h-6 w-[66%] mx-auto rounded bg-wa text-white text-[10px] font-extrabold uppercase tracking-widest flex items-center justify-between px-3">
+                  <span>3. Action</span><span>WA Lead</span>
+                </div>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col flex-1">
+              <h3 class="font-extrabold text-lg text-ink leading-snug">Strategi Funnel &amp; Iklan Umrah</h3>
+              <p class="text-sm text-ink/70 mt-2 leading-relaxed flex-1">
+                Rancangan kampanye Meta Ads 3 tahap (TOFU–MOFU–BOFU) untuk menyaring audiens hangat hingga chat konsultasi.
+              </p>
+              <div class="mt-5 pt-4 border-t border-ink/10 flex items-center justify-between gap-2">
+                <button type="button" data-project-open="ads"
+                        class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-ink hover:text-accent transition-colors cursor-pointer">
+                  <span>Lihat Detail</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-ink/45">Meta Ads</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 6: Copywriting & WA Conversion -->
+          <article class="project-card rounded-2xl border-2 border-ink/15 bg-white overflow-hidden flex flex-col reveal reveal-delay-2" data-category="artikel">
+            <div class="relative aspect-[4/3] overflow-hidden bg-[#14532d] text-white border-b border-ink/10 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-full bg-white text-[#14532d] text-[11px] font-bold uppercase tracking-wider">Conversion</span>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-white/60">Script Flow</span>
+              </div>
+              <!-- Mini Bubble Chat Visual -->
+              <div class="space-y-2 text-[11px] font-medium" aria-hidden="true">
+                <div class="max-w-[85%] rounded-xl rounded-tl-none bg-white/15 backdrop-blur px-3 py-2 border border-white/15">
+                  Assalamu'alaikum, info jadwal umrah terdekat?
+                </div>
+                <div class="max-w-[88%] ml-auto rounded-xl rounded-tr-none bg-white text-ink px-3 py-2 font-bold shadow">
+                  Wa'alaikumussalam! Ini ringkasan paket &amp; jadwalnya ya 😊
+                </div>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col flex-1">
+              <h3 class="font-extrabold text-lg text-ink leading-snug">Copywriting &amp; WA Closing</h3>
+              <p class="text-sm text-ink/70 mt-2 leading-relaxed flex-1">
+                Skrip balasan admin, FAQ ringkas, dan urutan follow-up sopan untuk meningkatkan rasio closing dari chat masuk.
+              </p>
+              <div class="mt-5 pt-4 border-t border-ink/10 flex items-center justify-between gap-2">
+                <button type="button" data-project-open="waFunnel"
+                        class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-ink hover:text-accent transition-colors cursor-pointer">
+                  <span>Lihat Detail</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-ink/45">WhatsApp</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HIGHLIGHT VIDEO TIKTOK ==================== -->
+    <section id="video-showcase" class="py-16 sm:py-24 border-t border-ink/15">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Kolom Kiri: Teks & Konteks Konten -->
+          <div class="lg:col-span-6 space-y-5 reveal">
+            <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.2em] text-accent">
+              <span class="w-2 h-2 rounded-full bg-accent"></span>
+              Featured Short-Form Video
+            </span>
+            <h2 class="font-display text-4xl sm:text-5xl text-ink leading-[0.98]">
+              KONTEN VIDEO<br />YANG <span class="text-accent">MENYENTUH.</span>
+            </h2>
+            <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+              &ldquo;Ada doa yang selalu ingin kita sampaikan langsung di depan Ka'bah. Semoga Allah segera mengundang kita menjadi tamu-Nya. Aamiin.&rdquo;
+            </p>
+            <p class="text-sm text-ink/65 leading-relaxed">
+              Salah satu contoh pendekatan konten storytelling vertikal yang dibangun untuk memicu keterlibatan alami (komentar, save, dan share) sekaligus menjaga relevansi brand <strong>Kabah Tour</strong> di platform video pendek.
+            </p>
+
+            <!-- Hashtags -->
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-3 py-1 rounded-full bg-white border border-ink/20 text-xs font-bold text-ink">#RinduBaitullah</span>
+              <span class="px-3 py-1 rounded-full bg-white border border-ink/20 text-xs font-bold text-ink">#ImpianUmrah</span>
+              <span class="px-3 py-1 rounded-full bg-white border border-ink/20 text-xs font-bold text-ink">#TanahSuci</span>
+              <span class="px-3 py-1 rounded-full bg-white border border-ink/20 text-xs font-bold text-ink">#KabahTour</span>
+              <span class="px-3 py-1 rounded-full bg-white border border-ink/20 text-xs font-bold text-ink">#UmrahBersama</span>
+              <span class="px-3 py-1 rounded-full bg-white border border-ink/20 text-xs font-bold text-ink">#DoaMuslim</span>
+            </div>
+
+            <div class="pt-3 flex flex-wrap gap-3">
+              <a href="https://wa.me/6285600122008?text=Halo%20Caesar%2C%20saya%20tertarik%20membuat%20konten%20video%20TikTok%2FReels%20untuk%20brand%20saya."
+                 target="_blank" rel="noopener noreferrer"
+                 class="btn-editorial inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-ink text-white text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+                <span>Kolaborasi Konten Video</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7"></path><path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: TikTok Embed Responsif 9:16 -->
+          <div class="lg:col-span-6 flex justify-center lg:justify-end reveal reveal-delay-1">
+            <div class="tiktok-shell">
+              <iframe
+                height="578"
+                width="325"
+                src="https://www.tiktok.com/player/v1/7717527271489162502?embed_from=webapp_share&music_info=1&description=1&autoplay=1&muted=1"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
+                title="Ada doa yang selalu ingin kita sampaikan langsung di depan Ka'bah. Semoga Allah segera mengundang kita menjadi tamu-Nya. Aamiin. #RinduBaitullah #ImpianUmrah #TanahSuci #KabahTour #UmrahBersama #DoaMuslim"
+                allowfullscreen
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PENGALAMAN KERJA & TESTIMONI ==================== -->
+    <section id="pengalaman" class="py-16 sm:py-24 border-t border-ink/15 bg-white/55">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+          <!-- Kolom Pengalaman Kerja -->
+          <div class="lg:col-span-5 reveal">
+            <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-accent mb-2">Perjalanan</span>
+            <h2 class="font-display text-4xl sm:text-5xl text-ink leading-none mb-8">EXPERIENCE</h2>
+
+            <ol class="relative border-l-2 border-ink ml-2 space-y-8">
+              <li class="pl-6 relative">
+                <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-accent border-2 border-ink"></span>
+                <p class="text-xs font-extrabold uppercase tracking-widest text-accent">2025 – Sekarang</p>
+                <h3 class="text-lg font-extrabold text-ink mt-1">Digital Marketer — Kabah Tour</h3>
+                <p class="text-sm text-ink/70 mt-1.5 leading-relaxed">
+                  Mengelola aset digital utama termasuk landing page <strong>kabahtour.my.id</strong>, konten Instagram <strong>@kab.ahtour</strong>, penulisan artikel SEO, serta video pendek TikTok untuk membangun kepercayaan calon jamaah.
+                </p>
+              </li>
+
+              <li class="pl-6 relative">
+                <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-ink border-2 border-ink"></span>
+                <p class="text-xs font-extrabold uppercase tracking-widest text-ink/60">2024 – Sekarang</p>
+                <h3 class="text-lg font-extrabold text-ink mt-1">Freelance Digital Marketer</h3>
+                <p class="text-sm text-ink/70 mt-1.5 leading-relaxed">
+                  Membantu perencanaan konten media sosial, copywriting promosi, dan optimasi alur komunikasi WhatsApp untuk UMKM &amp; brand lokal.
+                </p>
+              </li>
+
+              <li class="pl-6 relative">
+                <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-white border-2 border-ink"></span>
+                <p class="text-xs font-extrabold uppercase tracking-widest text-ink/60">Berkelanjutan</p>
+                <h3 class="text-lg font-extrabold text-ink mt-1">Riset &amp; Pengembangan Funnel</h3>
+                <p class="text-sm text-ink/70 mt-1.5 leading-relaxed">
+                  Terus mengasah strategi iklan berbayar (Meta &amp; TikTok Ads), analisis performa konten, serta teknik SEO terbaru untuk hasil yang terukur.
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Kolom Testimoni -->
+          <div class="lg:col-span-7 reveal reveal-delay-1">
+            <span class="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-accent mb-2">Kata Mereka</span>
+            <h2 class="font-display text-4xl sm:text-5xl text-ink leading-none mb-8">TESTIMONI</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- Testimoni 1 -->
+              <blockquote class="rounded-2xl border-2 border-ink/15 bg-white p-6 flex flex-col justify-between hover:border-ink transition-colors">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-accent text-sm tracking-widest" aria-label="Rating 5 dari 5">★★★★★</span>
+                    <span class="font-display text-3xl text-ink/15 leading-none">&ldquo;</span>
+                  </div>
+                  <p class="text-sm text-ink/80 leading-relaxed">
+                    Tampilan website dan artikel edukasi yang disusun terasa rapi, meyakinkan, dan memudahkan calon jamaah langsung menghubungi admin WhatsApp kami.
+                  </p>
+                </div>
+                <footer class="mt-5 pt-4 border-t border-ink/10 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-ink text-white font-display text-xs flex items-center justify-center shrink-0">KT</div>
+                  <div>
+                    <p class="text-xs font-extrabold text-ink">Tim Manajemen Kabah Tour</p>
+                    <p class="text-[11px] text-ink/55">Partner Proyek · Travel Haji &amp; Umrah</p>
+                  </div>
+                </footer>
+              </blockquote>
+
+              <!-- Testimoni 2 -->
+              <blockquote class="rounded-2xl border-2 border-ink/15 bg-white p-6 flex flex-col justify-between hover:border-ink transition-colors">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-accent text-sm tracking-widest" aria-label="Rating 5 dari 5">★★★★★</span>
+                    <span class="font-display text-3xl text-ink/15 leading-none">&ldquo;</span>
+                  </div>
+                  <p class="text-sm text-ink/80 leading-relaxed">
+                    Komunikasinya cepat, idenya segar, dan konten feed Instagram jadi lebih konsisten secara visual maupun pesan yang ingin disampaikan ke audiens.
+                  </p>
+                </div>
+                <footer class="mt-5 pt-4 border-t border-ink/10 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-accent text-white font-display text-xs flex items-center justify-center shrink-0">AR</div>
+                  <div>
+                    <p class="text-xs font-extrabold text-ink">Klien Kolaborasi Brand</p>
+                    <p class="text-[11px] text-ink/55">Placeholder — dapat diganti testimoni asli</p>
+                  </div>
+                </footer>
+              </blockquote>
+
+              <!-- Highlight CTA Strip -->
+              <div class="sm:col-span-2 rounded-2xl border-2 border-ink bg-paper p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <p class="text-xs font-extrabold uppercase tracking-widest text-accent">Tersedia untuk Kolaborasi</p>
+                  <p class="text-base font-extrabold text-ink mt-1">Butuh bantuan merapikan branding digital &amp; alur penjualan?</p>
+                </div>
+                <a href="https://wa.me/6285600122008?text=Halo%20Caesar%2C%20saya%20ingin%20tanya%20paket%20kolaborasi%20digital%20marketing."
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn-editorial shrink-0 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-ink text-white text-xs font-extrabold uppercase tracking-wider">
+                  Diskusi Gratis →
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. KONTAK ==================== -->
+    <section id="kontak" class="relative pt-4">
+      <!-- Robekan atas menuju section kontak hitam -->
+      <svg class="torn-divider text-[#0e0e0e]" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,22 L46,10 L96,32 L152,14 L212,30 L270,12 L332,34 L392,16 L454,30 L516,12 L578,28 L640,10 L702,32 L764,14 L824,30 L886,12 L948,34 L1010,18 L1072,30 L1132,12 L1194,28 L1254,14 L1316,32 L1378,16 L1440,24 L1440,48 L0,48 Z"/>
+      </svg>
+
+      <div class="paper-grid-dark text-white py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-xs font-bold uppercase tracking-[0.2em] text-white/85 mb-5">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            Mari Terhubung
+          </span>
+
+          <h2 class="font-display text-4xl sm:text-6xl leading-[0.95] tracking-tight">
+            SIAP MEMBANGUN<br />
+            <span class="text-accent">DAMPAK DIGITAL?</span>
+          </h2>
+
+          <p class="text-sm sm:text-base text-white/75 max-w-xl mx-auto mt-5 leading-relaxed">
+            Terbuka untuk proyek landing page, pengelolaan media sosial, artikel SEO, konten video pendek, maupun diskusi strategi digital marketing.
+          </p>
+
+          <!-- Tombol Utama WhatsApp & Email -->
+          <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <a href="https://wa.me/6285600122008?text=Halo%20Caesar%2C%20saya%20melihat%20portofolio%20Anda%20dan%20ingin%20berkolaborasi."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-editorial w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-wa text-white text-sm font-extrabold uppercase tracking-wider border-2 border-white/15">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.94 11.94 0 0 0 5.8 1.48h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.4ZM12.06 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.63-.24-.37a9.85 9.85 0 0 1-1.51-5.22c0-5.45 4.43-9.88 9.89-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.9 6.98c0 5.45-4.43 9.84-9.89 9.84Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>WhatsApp · 0856-0012-2008</span>
+            </a>
+
+            <!-- Ganti alamat email di bawah dengan email asli Anda -->
+            <a href="mailto:caesar.vawwaz@email.com?subject=Kolaborasi%20Digital%20Marketing"
+               class="btn-editorial w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-white text-ink text-sm font-extrabold uppercase tracking-wider border-2 border-white">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="M22 6l-10 7L2 6"></path>
+              </svg>
+              <span>Kirim Email</span>
+            </a>
+          </div>
+
+          <!-- Ikon Media Sosial -->
+          <div class="mt-10 flex items-center justify-center gap-3">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/kab.ahtour/" target="_blank" rel="noopener noreferrer"
+               aria-label="Instagram"
+               class="w-11 h-11 rounded-xl border border-white/25 bg-white/5 hover:bg-accent hover:border-accent flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle>
+              </svg>
+            </a>
+
+            <!-- TikTok -->
+            <a href="#video-showcase"
+               aria-label="Video TikTok"
+               class="w-11 h-11 rounded-xl border border-white/25 bg-white/5 hover:bg-accent hover:border-accent flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298 0 .593.046.87.14V9.4a6.33 6.33 0 0 0-.87-.06A6.34 6.34 0 0 0 3.14 15.68a6.34 6.34 0 0 0 10.86 4.46c1.19-1.19 1.86-2.81 1.86-4.5V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.05-.07Z"/>
+              </svg>
+            </a>
+
+            <!-- Website Proyek -->
+            <a href="https://kabahtour.my.id" target="_blank" rel="noopener noreferrer"
+               aria-label="Website Kabah Tour"
+               class="w-11 h-11 rounded-xl border border-white/25 bg-white/5 hover:bg-accent hover:border-accent flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M2 12h20"></path>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </a>
+
+            <!-- WhatsApp Icon -->
+            <a href="https://wa.me/6285600122008" target="_blank" rel="noopener noreferrer"
+               aria-label="WhatsApp"
+               class="w-11 h-11 rounded-xl border border-white/25 bg-white/5 hover:bg-wa hover:border-wa flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </a>
+          </div>
+          <p class="text-[11px] text-white/40 mt-4">
+            * Alamat email pada tombol Kirim Email menggunakan placeholder (<code>caesar.vawwaz@email.com</code>) dan dapat langsung diganti di <code>index.html</code>.
+          </p>
+        </div>
+
+        <!-- Footer Bottom -->
+        <footer class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/55 font-medium">
+          <p>&copy; <span id="footer-year">2026</span> Caesar Vawwaz Alvairuz Hidayat. All rights reserved.</p>
+          <a href="#top" class="inline-flex items-center gap-1.5 text-white/75 hover:text-accent font-bold uppercase tracking-wider transition-colors">
+            <span>Kembali ke Atas</span>
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path>
+            </svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MODAL DETAIL PROYEK ==================== -->
+  <div id="project-modal"
+       class="modal-backdrop fixed inset-0 z-[100] bg-ink/75 backdrop-blur-sm flex items-center justify-center p-4"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="modal-title"
+       aria-hidden="true">
+    <div class="modal-panel relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white border-2 border-ink shadow-[10px_10px_0_0_#ef233c] p-5 sm:p-7">
+      <button id="modal-close-btn" type="button"
+              class="sticky top-0 float-right w-9 h-9 rounded-full bg-ink text-white hover:bg-accent transition-colors flex items-center justify-center cursor-pointer z-10"
+              aria-label="Tutup detail proyek">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18"></path><path d="M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div id="modal-body" class="clear-both pt-1"></div>
+    </div>
+  </div>
+
+  <!-- Script Interaktif -->
+  <script src="script.js"></script>
+</body>
+</html>

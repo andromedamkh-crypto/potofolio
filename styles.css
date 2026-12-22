@@ -1,0 +1,319 @@
+/* =========================================================
+   Editorial Zine Portfolio — Caesar Vawwaz Alvairuz Hidayat
+   ========================================================= */
+
+:root {
+  --paper: #f2f2f0;
+  --paper-card: #ffffff;
+  --ink: #111111;
+  --ink-soft: #4a4a48;
+  --accent: #ef233c;
+  --accent-dark: #c9182b;
+  --line: rgba(17, 17, 17, 0.14);
+  --grid-line: rgba(17, 17, 17, 0.055);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--paper);
+  color: var(--ink);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Archivo Black', 'Impact', system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+/* Latar kertas grid halus khas referensi */
+.paper-grid {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px),
+    radial-gradient(rgba(17, 17, 17, 0.03) 1px, transparent 0);
+  background-size: 28px 28px, 28px 28px, 14px 14px;
+}
+
+.paper-grid-dark {
+  background-color: #0e0e0e;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Sticky Navbar */
+.site-header {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.site-header.scrolled {
+  background-color: rgba(242, 242, 240, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom-color: rgba(17, 17, 17, 0.14);
+  box-shadow: 0 8px 24px -18px rgba(17, 17, 17, 0.25);
+}
+
+/* Garis animasi menu */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Hamburger button transition */
+.hamburger-line {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: var(--ink);
+  transition: transform 0.28s ease, opacity 0.2s ease;
+  transform-origin: center;
+}
+
+.menu-open .hamburger-line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-open .hamburger-line:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0.4);
+}
+
+.menu-open .hamburger-line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Bingkai avatar hero dengan outline merah tegas bergaya kolase referensi */
+.hero-cutout-frame {
+  position: relative;
+  border: 6px solid var(--accent);
+  box-shadow:
+    0 0 0 2px #111111,
+    12px 12px 0 0 rgba(239, 35, 60, 0.22),
+    0 24px 50px -18px rgba(0, 0, 0, 0.65);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-cutout-frame:hover {
+  transform: translateY(-4px) rotate(-0.8deg);
+}
+
+/* Bounding box ala editor grafis di bagian Tentang Saya */
+.editor-frame {
+  position: relative;
+  border: 1.5px solid var(--accent);
+  padding: 6px;
+  background-color: rgba(255, 255, 255, 0.65);
+}
+
+.editor-handle {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  background: #ffffff;
+  border: 1.5px solid var(--accent);
+  z-index: 3;
+}
+
+.editor-handle.tl { top: -5px; left: -5px; }
+.editor-handle.tc { top: -5px; left: 50%; transform: translateX(-50%); }
+.editor-handle.tr { top: -5px; right: -5px; }
+.editor-handle.ml { top: 50%; left: -5px; transform: translateY(-50%); }
+.editor-handle.mr { top: 50%; right: -5px; transform: translateY(-50%); }
+.editor-handle.bl { bottom: -5px; left: -5px; }
+.editor-handle.bc { bottom: -5px; left: 50%; transform: translateX(-50%); }
+.editor-handle.br { bottom: -5px; right: -5px; }
+
+/* Divider robekan kertas SVG */
+.torn-divider {
+  display: block;
+  width: 100%;
+  height: auto;
+  line-height: 0;
+}
+
+/* Badge skill editorial */
+.skill-tile {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-tile:hover {
+  transform: translateY(-4px);
+  border-color: var(--ink);
+  box-shadow: 5px 5px 0 0 var(--ink);
+}
+
+/* Card proyek */
+.project-card {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--ink);
+  box-shadow: 8px 8px 0 0 var(--ink);
+}
+
+.project-card img {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-card:hover img {
+  transform: scale(1.045);
+}
+
+/* Filter tab aktif */
+.filter-btn {
+  transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, transform 0.2s ease;
+}
+
+.filter-btn.active {
+  background-color: var(--ink);
+  color: #ffffff;
+  border-color: var(--ink);
+}
+
+/* Embed TikTok responsif 9:16 tanpa overflow */
+.tiktok-shell {
+  width: 100%;
+  max-width: 325px;
+  aspect-ratio: 325 / 578;
+  position: relative;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  background: #0a0a0a;
+  border: 2px solid #111111;
+  box-shadow: 10px 10px 0 0 var(--accent);
+}
+
+.tiktok-shell iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Marquee pita nama di belakang hero foto */
+@keyframes marqueeSlide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeSlide 28s linear infinite;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Animasi tombol brutalist editorial */
+.btn-editorial {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-editorial:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 0 var(--accent);
+}
+
+.btn-editorial:active {
+  transform: translate(0, 0);
+  box-shadow: 1px 1px 0 0 var(--accent);
+}
+
+.btn-wa:hover {
+  box-shadow: 4px 4px 0 0 #111111;
+}
+
+/* Smooth Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 80ms; }
+.reveal-delay-2 { transition-delay: 160ms; }
+.reveal-delay-3 { transition-delay: 240ms; }
+
+/* Modal animasi */
+.modal-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+}
+
+.modal-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-panel {
+  transform: translateY(20px) scale(0.97);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-backdrop.open .modal-panel {
+  transform: translateY(0) scale(1);
+}
+
+/* Sembunyikan kartu saat difilter */
+.project-card.is-hidden {
+  display: none;
+}
+
+/* Hormati preferensi pengurangan gerak */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .marquee-track {
+    animation: none !important;
+  }
+  .project-card,
+  .project-card img,
+  .skill-tile,
+  .hero-cutout-frame,
+  .btn-editorial {
+    transition: none !important;
+  }
+}
